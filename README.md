@@ -1,6 +1,24 @@
+![Flutter CI](https://github.com/Amna-Kalsoom/HomeBites/actions/workflows/flutter-ci.yml/badge.svg)
 # question2
 
 A new Flutter project.
+
+## Firebase setup
+
+The app uses Firebase Authentication and Cloud Firestore for account profiles.
+Before testing sign up:
+
+1. In Firebase Console, enable **Email/Password** under Authentication sign-in
+   providers.
+2. Deploy the user-profile rules from the project root:
+
+   ```powershell
+   firebase deploy --only firestore:rules
+   ```
+
+3. Confirm `lib/firebase_options.dart` and the Android
+   `google-services.json` belong to the Firebase project configured for this
+   app.
 
 ## Getting Started
 
